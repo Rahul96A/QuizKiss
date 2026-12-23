@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#5b36df"><link rel="icon" href="cards.svg"><title>QuizKiss · Practice studio</title>
+<meta name="description" content="Build short quizzes, practice interview skills and review your answers.">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<header><div class="wrap nav">
+<a class="logo" href="#discover" aria-label="QuizKiss home"><svg width="36" height="36" viewBox="0 0 40 40" aria-hidden="true"><path d="M8 4Q19-1 31 4Q40 11 37 23Q35 30 28 32L31 38L19 34Q6 35 3 24Q-1 12 8 4Z" fill="#6539ec"/><path d="m12 18 5 5 11-12" stroke="#fff" fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>Quiz<span>Kiss</span></a>
+<nav aria-label="Main"><a href="#discover">Discover</a><a href="#mine">My quizzes</a><a href="#results">Results</a></nav>
+<button class="primary" data-action="new"><span class="plus">+</span>Create quiz</button>
+</div></header>
+<main id="view" class="wrap"></main>
+<div id="feedback" role="status"></div>
+<dialog id="modal"><form method="dialog"><h2></h2><p></p><div class="actions"><button value="cancel">Cancel</button><button value="yes" class="primary">Confirm</button></div></form></dialog>
+<input type="file" id="upload" accept="application/json,.json" hidden>
+<footer class="wrap">QuizKiss <span>·</span> Saved in this browser <span>·</span> <button data-action="help" class="text">How it works</button></footer>
+<script src="questions.js"></script><script src="app.js"></script>
+</body></html>

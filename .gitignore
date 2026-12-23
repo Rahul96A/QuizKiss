@@ -1,0 +1,18 @@
+.venv/
+__pycache__/
+.quizkiss-*
+.firebase/
+*.log
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+.firebaserc
+*service-account*.json
+*firebase-adminsdk*.json
+*.pem
+*.key
+*.py[cod]
+node_modules/
+.DS_Store
